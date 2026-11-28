@@ -227,6 +227,15 @@
     $("#china-nf").innerHTML = "No China registration found for: " + (D.china_not_found || []).map(function (n) { return esc(n.asset); }).join("; ") + ". Each ID links to the mirror page it was read from; to confirm on the official registry, search the ID at chinadrugtrials.org.cn.";
   }
 
+  /* ---------- automated daily check (written by a GitHub Action) ---------- */
+  fetch("trial_status.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (s) {
+    if (!s || !s.checked) return;
+    var box = document.createElement("div"); box.className = "auto";
+    var ch = (s.changes || []).slice().reverse();
+    box.innerHTML = "<b>Automated check.</b> A scheduled job asks ClinicalTrials.gov for the status of all " + s.studies_checked + " studies once a day. Last run: " + esc(s.checked) + ". " + (ch.length ? ch.length + " status change" + (ch.length > 1 ? "s" : "") + " on record:" : "No status change recorded since tracking began on " + esc(D.generated) + ".") + (ch.length ? "<ul>" + ch.map(function (c) { return "<li>" + esc(c.detected) + ": <a href=\"https://clinicaltrials.gov/study/" + esc(c.nct_id) + "\" rel=\"noopener\">" + esc(c.nct_id) + "</a> (" + esc(c.asset) + ", " + esc(c.sponsor) + ") went from " + esc(c.from) + " to " + esc(c.to) + ".</li>"; }).join("") + "</ul>" : "");
+    var anchor = $("#trial-groups"); anchor.parentNode.insertBefore(box, anchor);
+  }).catch(function () {});
+
   drawCross(); renderTable(); findings(); renderChina();
   var u = chartUpfront(), st = chartStage();
   $("#chart-table").innerHTML = "<table><thead><tr><th>Deal</th><th>Modality</th><th class='num'>Upfront, $M</th></tr></thead><tbody>" + u.map(function (d) { return "<tr><td>" + esc(d.licensor_short + " to " + d.licensee_short) + "</td><td>" + esc(d.modality_group) + "</td><td class='num'>" + d.upfront_usd_m + "</td></tr>"; }).join("") + "</tbody></table><table><thead><tr><th>Stage at signing</th><th class='num'>Core deals</th></tr></thead><tbody>" + st.map(function (r) { return "<tr><td>" + esc(r.s) + "</td><td class='num'>" + r.n + "</td></tr>"; }).join("") + "</tbody></table>";

@@ -31,3 +31,4 @@ Scope, sourcing rules and review: Emma Zhao. Research, code and first-pass check
 
 - `index.html`, `style.css`, `app.js`: the page, no build step
 - `data.js`: the dataset the page reads
+- `scripts/check_trials.py` and `.github/workflows/daily-check.yml`: a daily job that records trial status changes in `trial_status.json`
