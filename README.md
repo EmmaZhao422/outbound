@@ -1,2 +1,33 @@
-# outbound
-Tracker for obesity drugs discovered in China and liensed abroad. Portfolio project, alpha.
+# Outbound
+
+A small competitive-intelligence tracker for one narrow lane: obesity and metabolic drugs discovered in China and licensed to partners abroad, from 2023 onward.
+
+Live site: https://emmazhao422.github.io/outbound/
+
+## What is on the page
+
+- Every deal found, with stage at signing, territory, upfront and total, and a link to the page each figure was read from
+- A diagram linking each Chinese licensor to its overseas partner
+- Statements computed from the table (median upfront by stage, global versus regional deals, repeat buyers and sellers)
+- Registered trials for the licensed assets, with a button that pulls today's status from the ClinicalTrials.gov API
+- Upcoming readouts and closings the companies have put on the record
+- Third-party counts of the wider China out-licensing market
+
+## How the data was gathered
+
+An AI research agent searched company releases, SEC and exchange filings, and trade press on 2026-11-28 and recorded what it read on each source page. Three deals were re-checked against an independent search. No human has reviewed the full table yet. Rows without a primary source are flagged on the site.
+
+## Known gaps
+
+- China-side trial registrations are not yet matched to each asset
+- The trial list is a selection, not a census
+- Totals are announced ceilings, not cash paid
+
+## Who did what
+
+Scope, sourcing rules and review: Emma Zhao. Research, code and first-pass checks: Claude (AI). This is a portfolio project, not a commercial product.
+
+## Files
+
+- `index.html`, `style.css`, `app.js`: the page, no build step
+- `data.js`: the dataset the page reads

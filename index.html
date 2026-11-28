@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outbound: China-origin obesity drugs licensed abroad</title>
+<meta name="description" content="A small competitive-intelligence tracker: every out-licensing deal for a China-discovered obesity or metabolic drug since 2023, with terms, sources, trials and upcoming catalysts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#deals">Skip to the deal table</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#">Outbound</a>
+    <nav aria-label="Sections">
+      <a href="#deals">Deals</a>
+      <a href="#terms">Terms</a>
+      <a href="#trials">Trials</a>
+      <a href="#next">What's next</a>
+      <a href="#context">Context</a>
+      <a href="#method">Method and limits</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap">
+  <div class="hero-text">
+    <h1>Who is licensing China's obesity pipeline, and on what terms</h1>
+    <p class="lede" id="lede"></p>
+    <p class="for">Made for business development, search-and-evaluation and competitive-intelligence analysts who need the public record in one place: deal terms, the filing or release behind each number, the trials that followed, and the dates to watch.</p>
+    <p class="stamp" id="stamp"></p>
+  </div>
+  <figure class="cross" aria-labelledby="cross-cap">
+    <div class="cross-head">
+      <span>Discovered in China</span><span>Licensed to</span>
+    </div>
+    <div id="cross" role="img" aria-label="Diagram linking each Chinese licensor to its overseas partner. Line weight shows the disclosed upfront payment."></div>
+    <figcaption id="cross-cap">One line per deal. Thicker line, larger disclosed upfront. Dashed line, upfront not disclosed. Hover or tab to a line to read the deal.</figcaption>
+    <div id="cross-tip" class="tip" hidden></div>
+  </figure>
+</section>
+
+<section id="deals" class="wrap block">
+  <h2>The deals</h2>
+  <p class="sub">Dollar figures are the ceilings each company announced, not cash paid. Every row links to the page the numbers were read from.</p>
+  <div class="filters" role="group" aria-label="Filter deals">
+    <label>Rights <select id="f-scope"><option value="">All</option></select></label>
+    <label>Modality <select id="f-mod"><option value="">All</option></select></label>
+    <label>Stage at signing <select id="f-stage"><option value="">All</option></select></label>
+    <label>Year <select id="f-year"><option value="">All</option></select></label>
+    <button id="f-reset" type="button">Clear filters</button>
+    <span id="f-count" aria-live="polite"></span>
+  </div>
+  <div class="table-scroll">
+  <table id="deal-table">
+    <thead><tr>
+      <th><button data-sort="sort_date">Announced</button></th>
+      <th><button data-sort="licensor_short">Licensor</button></th>
+      <th><button data-sort="licensee_short">Partner</button></th>
+      <th>Asset and mechanism</th>
+      <th><button data-sort="stage_bucket">Stage at signing</button></th>
+      <th>Territory</th>
+      <th class="num"><button data-sort="upfront_usd_m">Upfront, $M</button></th>
+      <th class="num"><button data-sort="total_usd_m">Total, up to $M</button></th>
+      <th>Source</th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  </div>
+  <p class="note" id="deal-note"></p>
+</section>
+
+<section id="terms" class="wrap block">
+  <h2>What the terms say</h2>
+  <p class="sub">Each statement below is computed from the table above, so it changes when the table does.</p>
+  <ul id="findings" class="findings"></ul>
+  <div class="charts">
+    <figure class="chart">
+      <h3>Disclosed upfront payment by deal</h3>
+      <div id="chart-upfront" class="viz-root"></div>
+      <div class="legend" id="legend-mod"></div>
+    </figure>
+    <figure class="chart">
+      <h3>How early buyers come in</h3>
+      <p class="chart-sub">Deals by the lead asset's stage at signing</p>
+      <div id="chart-stage" class="viz-root"></div>
+    </figure>
+  </div>
+  <details class="tableview"><summary>View chart data as a table</summary><div id="chart-table"></div></details>
+</section>
+
+<section id="trials" class="wrap block">
+  <h2>The trials that followed</h2>
+  <p class="sub">Registered studies for the licensed assets on ClinicalTrials.gov. Status shown is from the last check; use the button to pull today's status straight from the registry.</p>
+  <p><button id="refresh" type="button">Check live status on ClinicalTrials.gov</button> <span id="refresh-msg" aria-live="polite"></span></p>
+  <div id="trial-groups"></div>
+  <div id="no-record"></div>
+</section>
+
+<section id="next" class="wrap block">
+  <h2>What's next</h2>
+  <p class="sub">Readouts, trial starts and closings the companies have put on the record. Past items are kept so you can see whether guidance held.</p>
+  <ol id="catalysts" class="cat"></ol>
+</section>
+
+<section id="context" class="wrap block">
+  <h2>The wider market</h2>
+  <p class="sub">Third-party counts of all China out-licensing, any therapy area. Sources disagree on totals; both figures are shown where they do.</p>
+  <div class="table-scroll"><table id="macro"><thead><tr><th>Measure</th><th>Reported figure</th><th>Source</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="method" class="wrap block method">
+  <h2>Method and limits</h2>
+  <div class="cols">
+    <div>
+      <h3>Who would use this, and for what decision</h3>
+      <p>A BD or search-and-evaluation analyst at a company deciding whether to license an obesity asset from China, and what a fair upfront looks like at a given stage. A CI analyst mapping which rivals already hold ex-China rights to which mechanism.</p>
+      <h3>What it does that a paid database does not</h3>
+      <p>Nothing a subscription to Citeline, Evaluate, Cortellis or PharmCube cannot. Those cover every therapy area with analyst-checked records. This page covers one narrow lane, shows the source behind every figure, and is free to read. It is a portfolio project, not a product.</p>
+    </div>
+    <div>
+      <h3>How the data was gathered</h3>
+      <p id="method-how"></p>
+      <h3>Known gaps</h3>
+      <ul>
+        <li>China-side registrations (chinadrugtrials.org.cn, ChiCTR) are not yet matched to each asset. That is the next addition.</li>
+        <li>The trial list covers Phase 2, Phase 3 and first-in-human studies. It is a selection, not a census.</li>
+        <li>Two Gan &amp; Lee regional deals have no primary release on file; they are marked unverified.</li>
+        <li>Euro-denominated terms were converted to dollars by the reporting outlet, not here.</li>
+        <li>"Total" combines development, regulatory and sales milestones that may never be paid.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="about">Built by <a href="https://github.com/EmmaZhao422">Emma Zhao</a>, Duke University, class of 2028, working with Claude. Research, code and first-pass checks were done by AI; scope, sources policy and review are Emma's. Corrections are welcome through <a href="https://github.com/EmmaZhao422/outbound/issues">GitHub issues</a>. Companion project: <a href="https://emmazhao422.github.io/trial-watch/">Trial Watch</a>.</p>
+</section>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
