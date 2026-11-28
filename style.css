@@ -131,3 +131,8 @@ tr.hl td{background:#eef6f5}
   .charts,.cols,.findings{grid-template-columns:1fr}
   .top nav{font-size:14px}
 }
+
+.h2h{background:var(--wash);border-left:3px solid var(--petrol);padding:10px 14px;border-radius:0 6px 6px 0;max-width:60em;margin:0 0 16px}
+#china-table td .cn{display:block;color:var(--ink-2);font-size:13px;margin-top:2px}
+#china-table td.study{min-width:300px}
+.filters input[type=checkbox]{margin-right:4px}

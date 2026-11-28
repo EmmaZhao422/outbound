@@ -206,7 +206,28 @@
     $("#macro tbody").innerHTML = D.macro.map(function (m) { return "<tr><td>" + esc(m.metric) + "</td><td>" + esc(m.value) + '</td><td><a href="' + esc(m.source_url) + '" rel="noopener">' + esc(m.source_name) + "</a></td></tr>"; }).join("");
   }
 
-  drawCross(); renderTable(); findings();
+  /* ---------- China registry ---------- */
+  function renderChina() {
+    var R = D.china_registry || []; if (!R.length) return;
+    var cos = [], phs = [];
+    R.forEach(function (r) { if (cos.indexOf(r.licensor) < 0) cos.push(r.licensor); if (phs.indexOf(r.phase) < 0) phs.push(r.phase); });
+    fill("#c-co", cos.sort()); fill("#c-ph", phs.sort());
+    var sema = R.filter(function (r) { return r.comparator === "semaglutide"; });
+    var p3 = R.filter(function (r) { return /Phase 3|Phase 2\/3/.test(r.phase); });
+    $("#h2h").innerHTML = "<b>" + R.length + " registrations</b> across " + cos.length + " licensors, " + p3.length + " of them Phase 3. <b>" + sema.length + " name semaglutide as the comparator</b> (" + sema.map(function (r) { return esc(r.asset.split(" ")[0]) + " " + esc(r.phase.replace("Phase ", "Ph")); }).join(", ") + "); none found against tirzepatide. Several more list an unnamed active control.";
+    function draw() {
+      var co = $("#c-co").value, ph = $("#c-ph").value, hh = $("#c-h2h").checked;
+      var rows = R.filter(function (r) { return (!co || r.licensor === co) && (!ph || r.phase === ph) && (!hh || r.comparator); }).sort(function (x, y) { return (y.first_posted || "") < (x.first_posted || "") ? -1 : 1; });
+      $("#china-table tbody").innerHTML = rows.map(function (r) {
+        return '<tr><td><a href="' + esc(r.source_url) + '" rel="noopener">' + esc(r.ctr_id) + "</a></td><td>" + esc(r.asset) + '<span class="cn">' + esc(r.licensor) + '</span></td><td class="study">' + esc(r.title_en) + '<span class="cn" lang="zh">' + esc(r.title_cn) + "</span></td><td>" + esc(r.phase) + "</td><td>" + esc(r.status_en) + '<span class="cn" lang="zh">' + esc(r.status_cn) + "</span></td><td>" + esc(r.first_posted || "") + '</td><td class="num">' + (r.target_enrollment == null ? "" : r.target_enrollment.toLocaleString("en-US")) + "</td><td>" + esc(r.comparator || "") + "</td></tr>";
+      }).join("") || '<tr><td colspan="8">No registrations match these filters.</td></tr>';
+      $("#c-count").textContent = "Showing " + rows.length + " of " + R.length;
+    }
+    ["#c-co", "#c-ph", "#c-h2h"].forEach(function (s) { $(s).addEventListener("change", draw); }); draw();
+    $("#china-nf").innerHTML = "No China registration found for: " + (D.china_not_found || []).map(function (n) { return esc(n.asset); }).join("; ") + ". Each ID links to the mirror page it was read from; to confirm on the official registry, search the ID at chinadrugtrials.org.cn.";
+  }
+
+  drawCross(); renderTable(); findings(); renderChina();
   var u = chartUpfront(), st = chartStage();
   $("#chart-table").innerHTML = "<table><thead><tr><th>Deal</th><th>Modality</th><th class='num'>Upfront, $M</th></tr></thead><tbody>" + u.map(function (d) { return "<tr><td>" + esc(d.licensor_short + " to " + d.licensee_short) + "</td><td>" + esc(d.modality_group) + "</td><td class='num'>" + d.upfront_usd_m + "</td></tr>"; }).join("") + "</tbody></table><table><thead><tr><th>Stage at signing</th><th class='num'>Core deals</th></tr></thead><tbody>" + st.map(function (r) { return "<tr><td>" + esc(r.s) + "</td><td class='num'>" + r.n + "</td></tr>"; }).join("") + "</tbody></table>";
   renderTrials(); renderCats();

@@ -19,6 +19,7 @@
       <a href="#deals">Deals</a>
       <a href="#terms">Terms</a>
       <a href="#trials">Trials</a>
+      <a href="#china">China registry</a>
       <a href="#next">What's next</a>
       <a href="#context">Context</a>
       <a href="#method">Method and limits</a>
@@ -101,6 +102,20 @@
   <div id="no-record"></div>
 </section>
 
+<section id="china" class="wrap block">
+  <h2>The China-side record</h2>
+  <p class="sub">The same assets on China's drug trial registry (chinadrugtrials.org.cn), which most English-language trackers do not read. Titles are translated here; the Chinese original is shown beneath. Records were read from a third-party mirror of the registry, so status reflects the mirror's last sync.</p>
+  <p class="h2h" id="h2h"></p>
+  <div class="filters" role="group" aria-label="Filter China registrations">
+    <label>Company <select id="c-co"><option value="">All</option></select></label>
+    <label>Phase <select id="c-ph"><option value="">All</option></select></label>
+    <label><input type="checkbox" id="c-h2h"> Named active comparator only</label>
+    <span id="c-count" aria-live="polite"></span>
+  </div>
+  <div class="table-scroll"><table id="china-table"><thead><tr><th>Registry ID</th><th>Asset</th><th>Study</th><th>Phase</th><th>Status</th><th>First posted</th><th class="num">Target n</th><th>Comparator</th></tr></thead><tbody></tbody></table></div>
+  <div id="china-nf" class="note"></div>
+</section>
+
 <section id="next" class="wrap block">
   <h2>What's next</h2>
   <p class="sub">Readouts, trial starts and closings the companies have put on the record. Past items are kept so you can see whether guidance held.</p>
@@ -127,7 +142,7 @@
       <p id="method-how"></p>
       <h3>Known gaps</h3>
       <ul>
-        <li>China-side registrations (chinadrugtrials.org.cn, ChiCTR) are not yet matched to each asset. That is the next addition.</li>
+        <li>China-side registrations were read from a mirror site, not the official registry, and exclude most pharmacology and bioequivalence studies.</li>
         <li>The trial list covers Phase 2, Phase 3 and first-in-human studies. It is a selection, not a census.</li>
         <li>Two Gan &amp; Lee regional deals have no primary release on file; they are marked unverified.</li>
         <li>Euro-denominated terms were converted to dollars by the reporting outlet, not here.</li>

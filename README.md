@@ -19,7 +19,7 @@ An AI research agent searched company releases, SEC and exchange filings, and tr
 
 ## Known gaps
 
-- China-side trial registrations are not yet matched to each asset
+- China-side registrations come from a mirror site and are a selection
 - The trial list is a selection, not a census
 - Totals are announced ceilings, not cash paid
 
