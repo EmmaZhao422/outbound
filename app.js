@@ -108,12 +108,13 @@
     var byStage = {}; withUp.forEach(function (d) { (byStage[d.stage_bucket] = byStage[d.stage_bucket] || []).push(d.upfront_usd_m); });
     var early = (byStage["Preclinical"] || []).concat(byStage["Phase 1 / Phase 1-ready"] || []);
     var late = (byStage["Phase 2"] || []).concat(byStage["Phase 3"] || []);
-    if (early.length && late.length) out.push("<b>Early assets are not cheaper.</b> Median disclosed upfront is $" + median(early) + "M for preclinical and Phase 1 deals (" + early.length + ") against $" + median(late) + "M for Phase 2 and Phase 3 deals (" + late.length + ").");
+    if (early.length && late.length) out.push("<b>Early assets are not cheaper.</b> Median disclosed upfront is $" + median(early) + "M for preclinical and Phase 1 deals (" + early.length + ") against $" + median(late) + "M for Phase 2 and Phase 3 deals (" + late.length + "). The sample is small, and regional deals for late-stage assets pull the second figure down.");
     var global = core.filter(function (d) { return d.scope === "Global or global ex-China"; }), reg = core.filter(function (d) { return d.scope === "Regional"; });
     var gU = global.filter(function (d) { return d.upfront_usd_m != null; }).map(function (d) { return d.upfront_usd_m; }), rU = reg.filter(function (d) { return d.upfront_usd_m != null; }).map(function (d) { return d.upfront_usd_m; });
     out.push("<b>Two different markets.</b> " + global.length + " deals hand over global or ex-China rights (median upfront $" + median(gU) + "M). " + reg.length + " are single-region deals" + (rU.length ? " with a median upfront of $" + median(rU) + "M" : "") + ".");
     var oral = core.filter(function (d) { return /^Oral/.test(d.modality_group); });
-    out.push("<b>Pills draw the buyers.</b> " + oral.length + " of " + core.length + " core deals are for an oral drug as the lead asset.");
+    var inj = core.filter(function (d) { return d.modality_group === "Injectable peptide"; });
+    out.push("<b>Oral versus injectable.</b> " + oral.length + " of " + core.length + " core deals lead with an oral drug and " + inj.length + " with an injectable peptide. Among global-rights deals with a disclosed upfront, the oral ones have a median of $" + median(oral.filter(function (d) { return d.scope !== "Regional" && d.upfront_usd_m != null; }).map(function (d) { return d.upfront_usd_m; })) + "M.");
     var cnt = function (k) { var m = {}; deals.forEach(function (d) { m[d[k]] = (m[d[k]] || 0) + 1; }); return Object.keys(m).filter(function (n) { return m[n] > 1; }).sort(function (a, b) { return m[b] - m[a]; }).map(function (n) { return n + " (" + m[n] + ")"; }); };
     out.push("<b>Repeat sellers:</b> " + cnt("licensor_short").join(", ") + ". <b>Repeat buyers:</b> " + cnt("licensee_short").join(", ") + ".");
     var yr = {}; withUp.forEach(function (d) { var y = d.sort_date.slice(0, 4); yr[y] = (yr[y] || 0) + d.upfront_usd_m; });
