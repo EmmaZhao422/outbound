@@ -18,7 +18,8 @@
   var first = deals[0].date_label.slice(0, 4);
   $("#lede").innerHTML = "<b>" + deals.length + " deals</b> since " + first + " have sent obesity and metabolic drugs discovered in China to partners abroad. The " + withUp.length + " that disclosed an upfront add up to <b>" + money(sumUp) + "</b> paid at signing.";
   $("#stamp").textContent = "Data as of " + D.generated + ". " + deals.filter(function (d) { return d.verified; }).length + " of " + deals.length + " deals read from a company release, filing or named news report; the rest are flagged.";
-  $("#method-how").textContent = "An AI research agent searched company press releases, SEC and exchange filings and trade press on " + D.generated + ", opened each source page, and recorded the figures it read there. Three deals (CSPC and AstraZeneca, Hengrui and Novo Nordisk, Gan & Lee and Menarini) were then re-checked against an independent search and matched. No human has reviewed the full table yet; treat it as a well-sourced draft.";
+  var rc = D.recheck || {};
+  $("#method-how").textContent = "An AI research agent searched company press releases, SEC and exchange filings and trade press on " + D.generated + ", opened each source page, and recorded the figures it read there. A second agent, which had not seen the first one's work, then re-checked every deal against an independent source: " + rc.match + " matched in full, " + rc.minor + " had small differences that are now corrected or footnoted (dates a few days apart, currency conversion, a rounded milestone figure), " + rc.mismatch + " had a material error, " + rc.unverifiable + " could not be confirmed and stays flagged, and " + rc.added + " missing deal was added. No human has reviewed the full table yet; treat it as a well-sourced draft.";
 
   /* ---------- crossing diagram ---------- */
   function drawCross() {
@@ -100,7 +101,7 @@
   ["#f-scope", "#f-mod", "#f-stage", "#f-year"].forEach(function (s) { $(s).addEventListener("change", renderTable); });
   $("#f-reset").addEventListener("click", function () { ["#f-scope", "#f-mod", "#f-stage", "#f-year"].forEach(function (s) { $(s).value = ""; }); renderTable(); });
   document.querySelectorAll("#deal-table thead button").forEach(function (b) { b.addEventListener("click", function () { if (sortKey === b.dataset.sort) sortDir = -sortDir; else { sortKey = b.dataset.sort; sortDir = (sortKey === "licensor_short" || sortKey === "licensee_short") ? 1 : -1; } renderTable(); }); });
-  $("#deal-note").textContent = "Gan & Lee and Menarini: the Shanghai exchange filing is dated 10 August 2026 and the joint release 3 September; the earlier date is used, and dollar figures are converted from euros by the source. CSPC and Madrigal: the release gives milestones of up to $2B while one outlet reports $2.08B for the whole deal, so the total is left blank.";
+  $("#deal-note").textContent = "Gan & Lee and Menarini: the Shanghai exchange filing is dated 10 August 2026 and the joint release 3 September; the earlier date is used. The deal is in euros (62M upfront, up to 726M in total, obesity indication only); dollar figures are the reporting outlet's conversion. SiranBio and GSK: the $55M upfront comes from trade press, and one outlet describes it as undisclosed. Minwei and Sidera: $35M covers upfront and near-term milestones together, so no upfront is shown. Rona and Roche: sources differ on whether Rona is based in China or California.";
 
   /* ---------- findings ---------- */
   function findings() {

@@ -286,7 +286,7 @@ window.OUTBOUND = {
    "equity": null,
    "source_url": "https://manilatimes.net/2025/01/10/tmt-newswire/pr-newswire/sciwind-biosciences-announces-global-licensing-and-collaboration-agreement-for-metabolic-disease-portfolio/2036616",
    "source_type": "licensor press release (PR Newswire syndication, dated 2025-01-10)",
-   "source_note": "\"about US$70m\" upfront and \"more than US$2.4bn\" milestones read on Sciwind release, so 2400 is a floor and the total is a derived floor. Verdiva launch release (date 2025-01-08 inferred from URL) gives the US$411m Series A but no licence terms. VRB-103 name seen on ClinicalTrials.gov.",
+   "source_note": "\"about US$70m\" upfront and \"more than US$2.4bn\" milestones read on Sciwind release, so 2400 is a floor and the total is a derived floor. Verdiva launch release (date 2025-01-08 inferred from URL) gives the US$411m Series A but no licence terms. VRB-103 name seen on ClinicalTrials.gov. Re-check 2026-11-28: Sciwind's own release is datelined 10 Jan 2025; the upfront is described as approximately US$70m of upfront consideration.",
    "extra_sources": [
     "https://www.businesswire.com/news/home/20250108537646/en/verdiva-bio-a-new-clinical-stage-cardiometabolic-company-launches-with-over-410m-in-series-a-financing-to-advance-next-generation-therapies"
    ],
@@ -395,17 +395,18 @@ window.OUTBOUND = {
    "territory": "Global exclusive",
    "upfront_usd_m": 120,
    "near_term_usd_m": null,
-   "milestones_usd_m": 2000,
-   "total_usd_m": null,
+   "milestones_usd_m": 1955,
+   "total_usd_m": 2075,
    "total_is_calculated": false,
    "royalty": "royalties on net sales, rate undisclosed",
    "equity": null,
    "source_url": "https://ir.madrigalpharma.com/node/16591",
    "source_type": "licensee press release",
-   "source_note": "US$120m upfront read on Madrigal release and Fierce. Milestone ceiling read as \"up to US$2bn\" on both; Yicai reports the whole deal as up to US$2.08bn, so it is unclear whether US$2bn includes the upfront. total left null for that reason.",
+   "source_note": "US$120m upfront read on Madrigal release and Fierce. Milestone ceiling read as \"up to US$2bn\" on both; Yicai reports the whole deal as up to US$2.08bn, so it is unclear whether US$2bn includes the upfront. total left null for that reason. Re-check 2026-11-28: CSPC's HKEX voluntary announcement (read via a mirror PDF) gives milestones up to US$1.955bn and total up to US$2.075bn.",
    "extra_sources": [
     "https://www.fiercebiotech.com/biotech/madrigal-pens-2b-pact-cspcs-preclinical-glp-1-eye-rezdiffra-mash-pairing",
-    "https://www.yicaiglobal.com/news/multinational-pharma-giants-are-entering-chinas-weight-loss-drug-assets-market"
+    "https://www.yicaiglobal.com/news/multinational-pharma-giants-are-entering-chinas-weight-loss-drug-assets-market",
+    "https://pdf.dfcfw.com/pdf/H2_AN202507301718393682_1.pdf"
    ],
    "verified": true,
    "in_core_scope": true,
@@ -417,6 +418,44 @@ window.OUTBOUND = {
    "scope": "Global or global ex-China",
    "date_label": "2025-07-30",
    "sort_date": "2025-07-30"
+  },
+  {
+   "announce_date": "2025-10-31",
+   "licensor": "Shanghai Minwei Biotechnology (Lepu Medical)",
+   "licensor_cn": "民为生物（乐普医疗）",
+   "licensor_ticker": "SZSE: 300003",
+   "licensee": "Sidera Bio",
+   "licensee_ticker": null,
+   "deal_type": "license",
+   "asset": "MWN105 injection",
+   "target_mechanism": "GLP-1 / GIP / FGF21 triple agonist",
+   "modality": "injectable peptide",
+   "dosing": null,
+   "stage_at_deal": "Phase 2 complete in China; Phase 3 enrolling (sources differ)",
+   "territory": "Worldwide ex-Greater China",
+   "upfront_usd_m": null,
+   "near_term_usd_m": 35,
+   "milestones_usd_m": 1010,
+   "total_usd_m": 1045,
+   "total_is_calculated": true,
+   "royalty": "tiered royalties, rates undisclosed",
+   "equity": "Minwei to take 9.99% of Sidera Bio",
+   "source_url": "https://filingreader.com/news-wire/shenzhen/2025-10-31/lepu-medical-expands-global-reach-with-licensing-deal-adjusts-capital",
+   "source_type": "filing summary",
+   "source_note": "Found by the independent re-check on 2026-11-28. US$35m covers upfront plus near-term milestones combined, so the upfront alone is not shown. A second page dates the announcement 3 Nov 2025. Ticker from memory.",
+   "extra_sources": [
+    "https://flcube.com/?p=45553"
+   ],
+   "verified": true,
+   "in_core_scope": true,
+   "id": "D23",
+   "licensor_short": "Minwei (Lepu)",
+   "licensee_short": "Sidera Bio",
+   "modality_group": "Injectable peptide",
+   "stage_bucket": "Phase 2",
+   "scope": "Global or global ex-China",
+   "date_label": "2025-10-31",
+   "sort_date": "2025-10-31"
   },
   {
    "announce_date": null,
@@ -441,7 +480,7 @@ window.OUTBOUND = {
    "equity": null,
    "source_url": "https://finance.stockstar.com/SS2026081100031268.shtml",
    "source_type": "Chinese financial media",
-   "source_note": "Month and counterparty from Stockstar article; Gan & Lee JW release also mentions a Latin America deal with \"PC\". Exact date and terms not found. Carnot Laboratories sponsors two Latin American Phase 3 trials on ClinicalTrials.gov; the PC=Carnot link is my inference.",
+   "source_note": "Month and counterparty from Stockstar article; Gan & Lee JW release also mentions a Latin America deal with \"PC\". Exact date and terms not found. Carnot Laboratories sponsors two Latin American Phase 3 trials on ClinicalTrials.gov; the PC=Carnot link is my inference. Re-check 2026-11-28: still no primary release found; Gan & Lee's own later release calls it an exclusive commercial agreement.",
    "extra_sources": [
     "https://www.biospace.com/press-releases/gan-lee-pharmaceuticals-signs-exclusive-license-agreement-with-jw-pharmaceutical-the-leading-south-korean-pharma-to-advance-the-global-commercialization-of-the-innovative-glp-1-receptor-agonist-bofanglutide"
    ],
@@ -512,8 +551,8 @@ window.OUTBOUND = {
    "territory": "worldwide (royalties on worldwide sales)",
    "upfront_usd_m": 20,
    "near_term_usd_m": null,
-   "milestones_usd_m": 2500,
-   "total_usd_m": null,
+   "milestones_usd_m": null,
+   "total_usd_m": 2500,
    "total_is_calculated": false,
    "royalty": "tiered single-digit royalties",
    "equity": null,
@@ -535,7 +574,7 @@ window.OUTBOUND = {
    "sort_date": "2025-12-11"
   },
   {
-   "announce_date": null,
+   "announce_date": "2025-12-29",
    "licensor": "Gan & Lee Pharmaceuticals",
    "licensor_cn": "甘李药业",
    "licensor_ticker": "SSE: 603087",
@@ -555,13 +594,13 @@ window.OUTBOUND = {
    "total_is_calculated": false,
    "royalty": null,
    "equity": null,
-   "source_url": "https://finance.stockstar.com/SS2026081100031268.shtml",
-   "source_type": "Chinese financial media",
-   "source_note": "Month and counterparty from Stockstar; also mentioned in Gan & Lee JW release. No primary release opened; terms not found.",
+   "source_url": "https://www.lupin.com/media/press-releases/lupin-signs-exclusive-licensing-agreement-with-gan-lee-pharmaceuticals-for-novel-glp-1-receptor-agonist",
+   "source_type": "licensee press release",
+   "source_note": "Re-check 2026-11-28: Lupin release dated 29 Dec 2025 found; a licence, supply and distribution agreement for India. No financial terms disclosed by either side.",
    "extra_sources": [
     "https://www.biospace.com/press-releases/gan-lee-pharmaceuticals-signs-exclusive-license-agreement-with-jw-pharmaceutical-the-leading-south-korean-pharma-to-advance-the-global-commercialization-of-the-innovative-glp-1-receptor-agonist-bofanglutide"
    ],
-   "verified": false,
+   "verified": true,
    "in_core_scope": true,
    "id": "D13",
    "announce_month": "2025-12",
@@ -570,8 +609,8 @@ window.OUTBOUND = {
    "modality_group": "Injectable peptide",
    "stage_bucket": "Phase 3",
    "scope": "Regional",
-   "date_label": "2025-12",
-   "sort_date": "2025-12-15"
+   "date_label": "2025-12-29",
+   "sort_date": "2025-12-29"
   },
   {
    "announce_date": "2026-01-30",
@@ -673,7 +712,7 @@ window.OUTBOUND = {
    "equity": null,
    "source_url": "https://www.fiercebiotech.com/biotech/gsk-pens-1b-deal-chinas-siranbio-oligonucleotide-could-reduce-adominal-fat",
    "source_type": "trade media",
-   "source_note": "Figures read on Fierce. Date: BioBucks tracker lists 6 May 2026; a trade article is dated 7 May, so the day is +/-1. Non-incretin obesity mechanism.",
+   "source_note": "Figures read on Fierce. Date: BioBucks tracker lists 6 May 2026; a trade article is dated 7 May, so the day is +/-1. Non-incretin obesity mechanism. Re-check 2026-11-28: the US$55m upfront appears in Fierce and one tracker; pharmaphorum describes the upfront as undisclosed.",
    "extra_sources": [
     "https://www.biobucks.co/biotech-bdl-tracker-2026"
    ],
@@ -711,7 +750,7 @@ window.OUTBOUND = {
    "equity": null,
    "source_url": "https://fiercebiotech.com/biotech/menarini-group-signs-771m-deal-take-gan-lee-glp-1-european-market",
    "source_type": "trade media",
-   "source_note": "Deal is denominated in euros: EUR 62m upfront, up to EUR 664m milestones. USD conversions (72 / 771) are those printed by Fierce; USD total is their sum. Date conflict: Stockstar reports the exchange announcement on the evening of 2026-08-10, while Fierce and the joint release are dated 2026-09-03. I used the earlier filing date.",
+   "source_note": "Deal is denominated in euros: EUR 62m upfront, up to EUR 664m milestones. USD conversions (72 / 771) are those printed by Fierce; USD total is their sum. Date conflict: Stockstar reports the exchange announcement on the evening of 2026-08-10, while Fierce and the joint release are dated 2026-09-03. I used the earlier filing date. Re-check 2026-11-28: the licence covers the overweight/obesity indication only; the euro total (EUR 726m) is a stated figure.",
    "extra_sources": [
     "https://finance.stockstar.com/SS2026081100031268.shtml",
     "https://www.biobucks.co/biotech-bdl-tracker-2026"
@@ -792,7 +831,7 @@ window.OUTBOUND = {
    "equity": null,
    "source_url": "https://www.biopharminternational.com/view/roche-rona-alk7-rnai-deal-obesity",
    "source_type": "trade media",
-   "source_note": "Upfront is not broken out: \"up to US$100m upfront and near-term\" (stored in near_term_usd_m), plus up to US$1.06bn milestones. Neither opened article states where Rona is based; the Vision Lifesciences China tracker lists it as a China out-licence. Chinese name from memory.",
+   "source_note": "Upfront is not broken out: \"up to US$100m upfront and near-term\" (stored in near_term_usd_m), plus up to US$1.06bn milestones. Neither opened article states where Rona is based; the Vision Lifesciences China tracker lists it as a China out-licence. Chinese name from memory. Re-check 2026-11-28: one outlet places Rona's base in Santa Barbara, California, another calls it a Chinese startup; origin not confirmed from a company page.",
    "extra_sources": [
     "https://biopharmaapac.com/news/18/8563/roche-secures-global-rights-to-rona-therapeutics-rnai-obesity-candidate-in-deal-worth-up-to-1-16-billion.html",
     "https://visionlifesciences.com/insights/china-biotech-outbound-licensing-tracker"
@@ -3085,5 +3124,13 @@ window.OUTBOUND = {
    "asset": "SA030 (SiranBio)",
    "note": "No CTR record found. A Phase 1 is listed on ClinicalTrials.gov (NCT07479862); mirror hits were a different siRNA (SGB-7342, Sanegene), not recorded."
   }
- ]
+ ],
+ "recheck": {
+  "date": "2026-11-28",
+  "match": 12,
+  "minor": 9,
+  "mismatch": 0,
+  "unverifiable": 1,
+  "added": 1
+ }
 };

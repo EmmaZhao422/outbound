@@ -15,7 +15,7 @@ Live site: https://emmazhao422.github.io/outbound/
 
 ## How the data was gathered
 
-An AI research agent searched company releases, SEC and exchange filings, and trade press on 2026-11-28 and recorded what it read on each source page. Three deals were re-checked against an independent search. No human has reviewed the full table yet. Rows without a primary source are flagged on the site.
+An AI research agent searched company releases, SEC and exchange filings, and trade press on 2026-11-28 and recorded what it read on each source page. A second agent then re-checked every deal against an independent source (12 matched, 9 small differences corrected or footnoted, 1 unconfirmed and flagged, 1 missing deal added). No human has reviewed the full table yet. Rows without a primary source are flagged on the site.
 
 ## Known gaps
 
