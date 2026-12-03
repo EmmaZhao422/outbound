@@ -29,8 +29,8 @@
    "last_update": "2026-02-27"
   },
   "NCT07670884": {
-   "status": "Recruiting",
-   "last_update": "2026-08-13"
+   "status": "Active, not recruiting",
+   "last_update": "2026-12-02"
   },
   "NCT06974851": {
    "status": "Recruiting",
@@ -90,7 +90,7 @@
   },
   "NCT07431086": {
    "status": "Active, not recruiting",
-   "last_update": "2026-06-17"
+   "last_update": "2026-12-03"
   },
   "NCT07685808": {
    "status": "Recruiting",
@@ -118,7 +118,7 @@
   },
   "NCT07668388": {
    "status": "Recruiting",
-   "last_update": "2026-10-07"
+   "last_update": "2026-12-02"
   },
   "NCT07281937": {
    "status": "Completed",
@@ -201,7 +201,17 @@
    "last_update": "2026-11-18"
   }
  },
- "changes": [],
- "checked": "2026-12-02",
+ "changes": [
+  {
+   "detected": "2026-12-03",
+   "nct_id": "NCT07670884",
+   "asset": "HRS9531 tablets",
+   "sponsor": "Fujian Shengdi (Hengrui)",
+   "from": "Recruiting",
+   "to": "Active, not recruiting",
+   "registry_updated": "2026-12-02"
+  }
+ ],
+ "checked": "2026-12-03",
  "studies_checked": 50
 }
