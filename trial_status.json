@@ -93,8 +93,8 @@
    "last_update": "2026-12-03"
   },
   "NCT07685808": {
-   "status": "Recruiting",
-   "last_update": "2026-11-18"
+   "status": "Active, not recruiting",
+   "last_update": "2026-12-09"
   },
   "NCT07896265": {
    "status": "Recruiting",
@@ -102,7 +102,7 @@
   },
   "NCT07830329": {
    "status": "Recruiting",
-   "last_update": "2026-11-10"
+   "last_update": "2026-12-09"
   },
   "NCT07177469": {
    "status": "Completed",
@@ -228,8 +228,17 @@
    "from": "Not yet recruiting",
    "to": "Recruiting",
    "registry_updated": "2026-12-08"
+  },
+  {
+   "detected": "2026-12-10",
+   "nct_id": "NCT07685808",
+   "asset": "olatorepatide",
+   "sponsor": "Regeneron",
+   "from": "Recruiting",
+   "to": "Active, not recruiting",
+   "registry_updated": "2026-12-09"
   }
  ],
- "checked": "2026-12-08",
+ "checked": "2026-12-10",
  "studies_checked": 50
 }
