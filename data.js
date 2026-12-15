@@ -1,5 +1,6 @@
 window.OUTBOUND = {
- "generated": "2026-11-28",
+ "generated": "2026-12-14",
+ "first_pass": "2026-11-28",
  "deals": [
   {
    "announce_date": "2023-11-09",
@@ -248,9 +249,11 @@ window.OUTBOUND = {
    "equity": null,
    "source_url": "https://www.biospace.com/press-releases/corxel-acquires-worldwide-excluding-greater-china-rights-to-an-oral-small-molecule-glp-1-ra-for-the-treatment-of-obesity-and-diabetes",
    "source_type": "licensee press release (via BioSpace)",
-   "source_note": "Financial terms not disclosed. Corxel is US-based with China roots. Chinese name of Vincentage not confirmed on an opened page.",
+   "source_note": "Financial terms not disclosed. Corxel is US-based with China roots. Chinese name of Vincentage not confirmed on an opened page. Update 2026-12-14 (AI re-opened both SEC documents): Corxel US and SPAC Amanat Acquisition Corp signed a definitive business combination agreement on 2026-10-25 (announced 2026-10-26); closing expected in the first half of 2027. Two financing figures are in circulation and both come from the companies' own release: about US$300m is the committed PIPE alone; about US$377m is the expected total gross proceeds of the transaction, i.e. the PIPE plus roughly US$75m held in Amanat's trust account, before transaction costs and assuming no redemptions by Amanat shareholders. Corxel's Rule 425 investor presentation of 2026-11-09 says Vincentage reported positive China Phase 3 topline results in May 2026 and submitted an NDA for VCT220 to NMPA in July 2026 (company statements, not checked against Vincentage or NMPA pages). Licensee corporate event; the licence terms are unchanged and still undisclosed.",
    "extra_sources": [
-    "https://biopharmadive.com/news/corxel-oral-glp1-vincentage-series-d-china-deal/810242"
+    "https://biopharmadive.com/news/corxel-oral-glp1-vincentage-series-d-china-deal/810242",
+    "https://www.sec.gov/Archives/edgar/data/0002112457/000121390026112236/ea030895401ex99-1.htm",
+    "https://www.sec.gov/Archives/edgar/data/0002112457/000121390026118014/ea0311240-425_corxel.htm"
    ],
    "verified": true,
    "in_core_scope": true,
@@ -630,15 +633,17 @@ window.OUTBOUND = {
    "near_term_usd_m": null,
    "milestones_usd_m": 17300,
    "total_usd_m": 18500,
-   "total_is_calculated": false,
+   "total_is_calculated": true,
    "royalty": "tiered royalties",
    "equity": null,
    "source_url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html",
    "source_type": "licensee press release",
-   "source_note": "US$1.2bn upfront and up to US$3.5bn development/regulatory milestones read on AZ release. BioPharma Dive adds up to US$13.8bn sales-linked payments and the ~US$18.5bn total; milestones_usd_m = 3500 + 13800.",
+   "source_note": "US$1.2bn upfront and up to US$3.5bn development/regulatory milestones read on AZ release. BioPharma Dive adds up to US$13.8bn sales-linked payments and the ~US$18.5bn total; milestones_usd_m = 3500 + 13800. Update 2026-12-14 (AI re-opened CSPC's HKEX announcement of 2026-01-30 on the company's IR mirror): it states US$1.2bn upfront, up to US$3.5bn R&D milestones and up to US$13.8bn sales milestones and gives no single total, so total_usd_m (18500) is the sum of the three parts and total_is_calculated is now true. AstraZeneca's own release was not re-opened on 2026-12-14 (the site refused the automated request). CSPC's results announcement for the nine months to 30 September 2026 (dated 2026-11-18, opened 2026-12-14) says the US$1.2bn upfront was received in May 2026 and a US$25m development milestone in July 2026, and that US$840m (about RMB 5.74bn) of the upfront was recognised as licence fee income in the period; total licence fee income for the nine months was RMB 6,268m.",
    "extra_sources": [
     "https://biopharmadive.com/news/astrazeneca-obesity-deal-china-cspc-ai/810942",
-    "https://www.ksl.com/article/51630473/factbox-major-drugmakers-turn-to-china-for-licensing-deals"
+    "https://www.ksl.com/article/51630473/factbox-major-drugmakers-turn-to-china-for-licensing-deals",
+    "https://doc.irasia.com/listco/hk/cspc/announcement/a260130.pdf",
+    "https://doc.irasia.com/listco/hk/cspc/interim/2026/int3q.pdf"
    ],
    "verified": true,
    "in_core_scope": true,
@@ -703,17 +708,18 @@ window.OUTBOUND = {
    "dosing": null,
    "stage_at_deal": "Phase 1 (overweight/obese participants)",
    "territory": "Worldwide ex-Greater China",
-   "upfront_usd_m": 55,
+   "upfront_usd_m": null,
    "near_term_usd_m": null,
-   "milestones_usd_m": 1000,
-   "total_usd_m": 1055,
-   "total_is_calculated": true,
+   "milestones_usd_m": 1005,
+   "total_usd_m": null,
+   "total_is_calculated": false,
    "royalty": "tiered royalties",
    "equity": null,
-   "source_url": "https://www.fiercebiotech.com/biotech/gsk-pens-1b-deal-chinas-siranbio-oligonucleotide-could-reduce-adominal-fat",
-   "source_type": "trade media",
-   "source_note": "Figures read on Fierce. Date: BioBucks tracker lists 6 May 2026; a trade article is dated 7 May, so the day is +/-1. Non-incretin obesity mechanism. Re-check 2026-11-28: the US$55m upfront appears in Fierce and one tracker; pharmaphorum describes the upfront as undisclosed.",
+   "source_url": "https://www.siranbio.com/en/news/html/?38.html",
+   "source_type": "licensor press release",
+   "source_note": "Figures read on Fierce. Date: BioBucks tracker lists 6 May 2026; a trade article is dated 7 May, so the day is +/-1. Non-incretin obesity mechanism. Re-check 2026-11-28: the US$55m upfront appears in Fierce and one tracker; pharmaphorum describes the upfront as undisclosed. Correction 2026-12-14 (AI re-opened SiranBio's own release, dated 2026-05-06): the release says GSK will pay an upfront fee, amount not stated, plus success-based development, regulatory and commercial milestones of up to US$1.005bn, and tiered royalties. upfront_usd_m changed 55 -> null, milestones_usd_m 1000 -> 1005, total_usd_m 1055 -> null (no single total is given; the wording leaves open whether the US$1.005bn includes the upfront). The US$55m upfront is reported by trade press (Fierce Biotech), not confirmed by the companies. The announcement date is now confirmed as 2026-05-06 from the release itself. No GSK release was opened.",
    "extra_sources": [
+    "https://www.fiercebiotech.com/biotech/gsk-pens-1b-deal-chinas-siranbio-oligonucleotide-could-reduce-adominal-fat",
     "https://www.biobucks.co/biotech-bdl-tracker-2026"
    ],
    "verified": true,
@@ -748,10 +754,13 @@ window.OUTBOUND = {
    "total_is_calculated": true,
    "royalty": "double-digit royalties",
    "equity": null,
-   "source_url": "https://fiercebiotech.com/biotech/menarini-group-signs-771m-deal-take-gan-lee-glp-1-european-market",
-   "source_type": "trade media",
-   "source_note": "Deal is denominated in euros: EUR 62m upfront, up to EUR 664m milestones. USD conversions (72 / 771) are those printed by Fierce; USD total is their sum. Date conflict: Stockstar reports the exchange announcement on the evening of 2026-08-10, while Fierce and the joint release are dated 2026-09-03. I used the earlier filing date. Re-check 2026-11-28: the licence covers the overweight/obesity indication only; the euro total (EUR 726m) is a stated figure.",
+   "original_currency": "EUR",
+   "usd_conversion": "USD figures (72 / 771 / 843) are the conversion printed by Fierce Biotech on 2026-09-03, not company figures; the companies state euros only.",
+   "source_url": "https://www.webdisclosure.com/press-release/etr-gan-lee-and-menarini-group-partner-to-advance-bofanglutide-in-europe-CYgnc7W3RdO",
+   "source_type": "joint company press release (EQS / PR Newswire)",
+   "source_note": "Deal is denominated in euros: EUR 62m upfront, up to EUR 664m milestones. USD conversions (72 / 771) are those printed by Fierce; USD total is their sum. Date conflict: Stockstar reports the exchange announcement on the evening of 2026-08-10, while Fierce and the joint release are dated 2026-09-03. I used the earlier filing date. Re-check 2026-11-28: the licence covers the overweight/obesity indication only; the euro total (EUR 726m) is a stated figure. Update 2026-12-14 (AI re-opened the joint Gan & Lee / Menarini release, datelined 2026-09-03): original currency is the euro: EUR 62m upfront, up to EUR 664m milestones, aggregate up to EUR 726m excluding royalties, double-digit royalties, 39 European countries. ⚠ unverified: the 2026-08-10 announcement date rests on Chinese financial media reports of the Shanghai exchange filing; the filing itself could not be opened.",
    "extra_sources": [
+    "https://fiercebiotech.com/biotech/menarini-group-signs-771m-deal-take-gan-lee-glp-1-european-market",
     "https://finance.stockstar.com/SS2026081100031268.shtml",
     "https://www.biobucks.co/biotech-bdl-tracker-2026"
    ],
@@ -826,18 +835,22 @@ window.OUTBOUND = {
    "near_term_usd_m": 100,
    "milestones_usd_m": 1060,
    "total_usd_m": 1160,
-   "total_is_calculated": false,
+   "total_is_calculated": true,
    "royalty": "tiered royalties on global net sales",
    "equity": null,
-   "source_url": "https://www.biopharminternational.com/view/roche-rona-alk7-rnai-deal-obesity",
-   "source_type": "trade media",
-   "source_note": "Upfront is not broken out: \"up to US$100m upfront and near-term\" (stored in near_term_usd_m), plus up to US$1.06bn milestones. Neither opened article states where Rona is based; the Vision Lifesciences China tracker lists it as a China out-licence. Chinese name from memory. Re-check 2026-11-28: one outlet places Rona's base in Santa Barbara, California, another calls it a Chinese startup; origin not confirmed from a company page.",
+   "source_url": "https://www.prnewswire.com/news-releases/rona-therapeutics-enters-into-global-license-agreement-with-roche-for-alk7-targeting-rnai-therapy-for-obesity-and-metabolic-diseases-302905730.html",
+   "source_type": "licensor press release (PR Newswire)",
+   "source_note": "Upfront is not broken out: \"up to US$100m upfront and near-term\" (stored in near_term_usd_m), plus up to US$1.06bn milestones. Neither opened article states where Rona is based; the Vision Lifesciences China tracker lists it as a China out-licence. Chinese name from memory. Re-check 2026-11-28: one outlet places Rona's base in Santa Barbara, California, another calls it a Chinese startup; origin not confirmed from a company page. Update 2026-12-14 (AI re-opened Rona's own release of 2026-10-13): terms confirmed (upfront and near-term milestone payments of up to US$100m; up to US$1.06bn development, regulatory and commercial milestones; tiered royalties). The release gives no single total, so total_usd_m (1160) is a sum and total_is_calculated is now true. It calls the asset an investigational RNAi candidate and does not state a development stage, so 'preclinical' is not confirmed at source. China origin: to be confirmed. The release is datelined Santa Barbara, Calif. and says nothing about China; Rona's website (opened 2026-12-14) lists its address in Pudong New Area, Shanghai; BioCentury (2026-10-15) calls Rona China-based. No company page states where the ALK7 candidate was discovered.",
    "extra_sources": [
+    "https://www.biopharminternational.com/view/roche-rona-alk7-rnai-deal-obesity",
     "https://biopharmaapac.com/news/18/8563/roche-secures-global-rights-to-rona-therapeutics-rnai-obesity-candidate-in-deal-worth-up-to-1-16-billion.html",
-    "https://visionlifesciences.com/insights/china-biotech-outbound-licensing-tracker"
+    "https://visionlifesciences.com/insights/china-biotech-outbound-licensing-tracker",
+    "https://www.ronatherapeutics.com/",
+    "https://www.biocentury.com/article/661153/roche-turns-to-china-s-rona-for-alk7-sirna-for-selective-fat-loss"
    ],
    "verified": true,
    "in_core_scope": true,
+   "origin_confirmed": false,
    "id": "D21",
    "licensor_short": "Rona",
    "licensee_short": "Roche",
@@ -976,24 +989,24 @@ window.OUTBOUND = {
    "asset": "HRS9531 tablets",
    "sponsor": "Fujian Shengdi (Hengrui)",
    "phase": "Phase 3",
-   "status": "Recruiting",
+   "status": "Active, not recruiting",
    "indication": "overweight/obesity",
    "deal_id": "D03",
    "china_registry_id": null,
    "source_url": "https://clinicaltrials.gov/study/NCT07670884",
-   "checked": "2026-11-28 via ClinicalTrials.gov API v2 in browser"
+   "checked": "2026-11-28 via ClinicalTrials.gov API v2 in browser; 2026-12-03 status change Recruiting -> Active, not recruiting recorded by this repository's daily job (trial_status.json, registry last update 2026-12-02). ⚠ unverified: not independently re-opened on the registry on 2026-12-14."
   },
   {
    "nct_id": "NCT06974851",
    "asset": "HRS9531 injection",
    "sponsor": "Fujian Shengdi (Hengrui)",
    "phase": "Phase 3",
-   "status": "Recruiting",
+   "status": "Active, not recruiting",
    "indication": "OSA with obesity",
    "deal_id": "D03",
    "china_registry_id": null,
    "source_url": "https://clinicaltrials.gov/study/NCT06974851",
-   "checked": "2026-11-28 via ClinicalTrials.gov API v2 in browser"
+   "checked": "2026-11-28 via ClinicalTrials.gov API v2 in browser; 2026-12-08 status change Recruiting -> Active, not recruiting recorded by this repository's daily job (trial_status.json, registry last update 2026-12-08). ⚠ unverified: not independently re-opened on the registry on 2026-12-14."
   },
   {
    "nct_id": "NCT06904105",
@@ -1168,24 +1181,24 @@ window.OUTBOUND = {
    "asset": "olatorepatide",
    "sponsor": "Regeneron",
    "phase": "Phase 2",
-   "status": "Recruiting",
+   "status": "Active, not recruiting",
    "indication": "overweight/obesity without diabetes",
    "deal_id": "D10",
    "china_registry_id": null,
    "source_url": "https://clinicaltrials.gov/study/NCT07685808",
-   "checked": "2026-11-28 via ClinicalTrials.gov API v2 in browser"
+   "checked": "2026-11-28 via ClinicalTrials.gov API v2 in browser; 2026-12-10 status change Recruiting -> Active, not recruiting recorded by this repository's daily job (trial_status.json, registry last update 2026-12-09). ⚠ unverified: not independently re-opened on the registry on 2026-12-14."
   },
   {
    "nct_id": "NCT07896265",
    "asset": "olatorepatide",
    "sponsor": "Regeneron",
    "phase": "Phase 3",
-   "status": "Not yet recruiting",
+   "status": "Recruiting",
    "indication": "overweight/obesity without diabetes",
    "deal_id": "D10",
    "china_registry_id": null,
    "source_url": "https://clinicaltrials.gov/study/NCT07896265",
-   "checked": "2026-11-28 via ClinicalTrials.gov API v2 in browser"
+   "checked": "2026-11-28 via ClinicalTrials.gov API v2 in browser; 2026-12-08 status change Not yet recruiting -> Recruiting recorded by this repository's daily job (trial_status.json, registry last update 2026-12-08). ⚠ unverified: not independently re-opened on the registry on 2026-12-14."
   },
   {
    "nct_id": "NCT07830329",
@@ -1514,6 +1527,14 @@ window.OUTBOUND = {
    "note": "Fierce article carries no explicit date."
   },
   {
+   "date": "2026-11-04",
+   "type": "data readout (past)",
+   "asset": "bofanglutide (GZR18)",
+   "event": "Gan & Lee reported that GRADUAL-3, a China Phase 3b study of once-monthly maintenance dosing after 52 weeks of once-every-two-weeks treatment in GRADUAL-1, met its primary endpoint: mean body-weight change at 24 weeks 0.41% (24 mg) and -0.12% (48 mg) versus 8.52% on placebo (both p<0.0001).",
+   "source_url": "https://www.prnewswire.com/news-releases/a-new-paradigm-for-long-term-weight-management-once-monthly-bofanglutide-maintenance-therapy-delivers-positive-results-in-weight-control-and-maintenance-over-24-weeks--gan--lee-pharmaceuticals-gradual-3-study-meets-its-primary-302928663.html",
+   "note": "Company-reported topline read on Gan & Lee's own release (AI re-opened 2026-12-14); not peer-reviewed. China trial; the partners in D12, D13, D17 and D19 hold regional rights outside China."
+  },
+  {
    "date": "by end 2026",
    "type": "trial start",
    "asset": "KAI-4729",
@@ -1536,6 +1557,14 @@ window.OUTBOUND = {
    "event": "Global Phase 3 obesity programme expected to start after completed End-of-Phase-2 meeting with FDA.",
    "source_url": "https://www.sec.gov/Archives/edgar/data/0002096997/000119312526447232/ck0002096997-ex99_1.htm",
    "note": null
+  },
+  {
+   "date": "1H 2027",
+   "type": "trial start",
+   "asset": "CX11 (VCT220)",
+   "event": "Corxel plans to start its global ex-China Phase 3 programme; the same investor presentation says both Q1 2027 and 1H 2027. The SPAC merger with Amanat Acquisition Corp is expected to close in the first half of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0002112457/000121390026118014/ea0311240-425_corxel.htm",
+   "note": "Forward-looking statements in a Rule 425 investor presentation dated 2026-11-09 (AI re-opened 2026-12-14); timing stated two ways. Closing depends on shareholder approval and other conditions."
   },
   {
    "date": "mid-2027",
@@ -3132,5 +3161,13 @@ window.OUTBOUND = {
   "mismatch": 0,
   "unverifiable": 1,
   "added": 1
+ },
+ "reverify": {
+  "date": "2026-12-14",
+  "by": "AI agent (Claude)",
+  "human_verified_deals": 0,
+  "summary": "On 2026-12-14 an AI agent re-opened the primary source for the items changed that day: the financial terms of SiranBio and GSK (corrected), CSPC and AstraZeneca, Gan & Lee and Menarini (euro amounts) and Rona and Roche; the Corxel financing figures in its SEC filings; and the Gan & Lee GRADUAL-3 readout. Not re-verified that day: every other deal and field, the four trial status changes (taken from this site's own daily registry job), and the 10 August date of the Gan & Lee and Menarini filing.",
+  "new_deals_found": 0,
+  "search_window": "2026-12-05 to 2026-12-14"
  }
 };

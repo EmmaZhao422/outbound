@@ -139,3 +139,5 @@ tr.hl td{background:#eef6f5}
 
 .auto{background:var(--wash);border-left:3px solid var(--petrol);padding:10px 14px;border-radius:0 6px 6px 0;max-width:60em;margin:0 0 16px;font-size:15px}
 .auto ul{margin:6px 0 0;padding-left:18px}
+td.num .mech{white-space:normal;min-width:8.5em}
+td.src{white-space:normal;min-width:9em}

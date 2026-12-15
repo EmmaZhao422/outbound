@@ -17,6 +17,8 @@ Live site: https://emmazhao422.github.io/outbound/
 
 An AI research agent searched company releases, SEC and exchange filings, and trade press on 2026-11-28 and recorded what it read on each source page. A second agent then re-checked every deal against an independent source (12 matched, 9 small differences corrected or footnoted, 1 unconfirmed and flagged, 1 missing deal added). No human has reviewed the full table yet. Rows without a primary source are flagged on the site.
 
+Update 2026-12-14 (AI work): an AI agent re-opened the primary source for the items changed that day. SiranBio and GSK was corrected to SiranBio's own release (upfront amount not stated, milestones up to US$1.005bn; the US$55m upfront is trade-press reporting only). CSPC and AstraZeneca and Rona and Roche totals are now marked as sums of parts. Gan & Lee and Menarini is labelled as a euro deal with a trade-press dollar conversion. Rona's China origin is marked to be confirmed. Corxel's SPAC financing and the Gan & Lee GRADUAL-3 readout were added from company documents. Four trial status changes come from this repository's own daily job and were not re-opened by hand. No new deal was found for 2026-12-05 to 2026-12-14. Everything else is as of 2026-11-28. No human has verified any deal yet.
+
 ## Known gaps
 
 - China-side registrations come from a mirror site and are a selection
