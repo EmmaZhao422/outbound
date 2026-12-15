@@ -27,7 +27,7 @@ Update 2026-12-14 (AI work): an AI agent re-opened the primary source for the it
 
 ## Who did what
 
-Scope, sourcing rules and review: Emma Zhao. Research, code and first-pass checks: Claude (AI). This is a portfolio project, not a commercial product.
+Project owner: Emma Zhao. Scope, sourcing rules, research, code and all checks so far: Claude (AI). Emma has not reviewed the deals yet; her review is planned. This is a portfolio project, not a commercial product.
 
 ## Files
 
